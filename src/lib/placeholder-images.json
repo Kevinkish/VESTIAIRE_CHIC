@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "vestiaire-chic-hero",
+      "description": "A stylish woman in a chic outfit, embodying the brand's aesthetic.",
+      "imageUrl": "https://picsum.photos/seed/101/1200/800",
+      "imageHint": "woman fashion"
+    },
+    {
+      "id": "product-tshirt-1",
+      "description": "A high-quality white t-shirt made from organic cotton.",
+      "imageUrl": "https://picsum.photos/seed/102/800/1000",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "product-dress-1",
+      "description": "An elegant beige linen dress perfect for summer days.",
+      "imageUrl": "https://picsum.photos/seed/103/800/1200",
+      "imageHint": "beige dress"
+    },
+    {
+      "id": "product-pants-1",
+      "description": "Classic black tailored trousers for a sophisticated look.",
+      "imageUrl": "https://picsum.photos/seed/104/800/1200",
+      "imageHint": "black pants"
+    },
+    {
+      "id": "product-jacket-1",
+      "description": "A versatile denim jacket with a modern fit.",
+      "imageUrl": "https://picsum.photos/seed/105/800/1000",
+      "imageHint": "denim jacket"
+    },
+    {
+      "id": "product-shoes-1",
+      "description": "Minimalist white leather sneakers for everyday wear.",
+      "imageUrl": "https://picsum.photos/seed/106/800/800",
+      "imageHint": "white sneakers"
+    },
+    {
+      "id": "product-bag-1",
+      "description": "A timeless brown leather tote bag.",
+      "imageUrl": "https://picsum.photos/seed/107/800/800",
+      "imageHint": "leather bag"
+    },
+    {
+      "id": "product-sweater-1",
+      "description": "A cozy sage green cashmere sweater.",
+      "imageUrl": "https://picsum.photos/seed/108/800/1000",
+      "imageHint": "green sweater"
+    },
+    {
+      "id": "product-skirt-1",
+      "description": "A flowing floral midi skirt.",
+      "imageUrl": "https://picsum.photos/seed/109/800/1200",
+      "imageHint": "floral skirt"
+    },
+    {
+      "id": "product-blouse-1",
+      "description": "A silk blouse with delicate button details.",
+      "imageUrl": "https://picsum.photos/seed/110/800/1000",
+      "imageHint": "silk blouse"
+    },
+    {
+      "id": "product-jeans-1",
+      "description": "Straight-leg light-wash denim jeans.",
+      "imageUrl": "https://picsum.photos/seed/111/800/1200",
+      "imageHint": "denim jeans"
+    },
+    {
+      "id": "product-heels-1",
+      "description": "Elegant black strap heels for evening occasions.",
+      "imageUrl": "https://picsum.photos/seed/112/800/800",
+      "imageHint": "black heels"
+    },
+    {
+      "id": "product-coat-1",
+      "description": "A classic camel wool coat for timeless style.",
+      "imageUrl": "https://picsum.photos/seed/113/800/1200",
+      "imageHint": "wool coat"
+    }
+  ]
 }
