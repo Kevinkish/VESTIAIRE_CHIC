@@ -5,6 +5,7 @@ import { Logo } from './logo';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
 import { useCart } from '@/hooks/use-cart';
+import { ThemeToggle } from './theme-toggle';
 
 export function Header() {
   const { totalItems } = useCart();
@@ -37,6 +38,7 @@ export function Header() {
         </nav>
 
         <div className="flex flex-1 items-center justify-end gap-2">
+          <ThemeToggle />
           <Button variant="ghost" size="icon" aria-label="Search">
             <Search className="h-5 w-5" />
           </Button>
