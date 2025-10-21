@@ -1,3 +1,4 @@
+'use client';
 import Image from 'next/image';
 import {
   Card,
@@ -17,10 +18,18 @@ import {
 import { Button } from '@/components/ui/button';
 import { PlusCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
-import { products } from '@/lib/data';
 import Link from 'next/link';
+import { useCollection } from '@/firebase';
+import { collection } from 'firebase/firestore';
+import type { Product } from '@/lib/types';
+import { Skeleton } from '@/components/ui/skeleton';
+
 
 export default function AdminProductsPage() {
+  const { data: products, isLoading } = useCollection<Product>(
+    (db) => collection(db, 'products')
+  );
+
   return (
     <div className="flex min-h-screen w-full flex-col bg-muted/40">
       <div className="flex flex-col sm:gap-4 sm:py-4 sm:pl-14">
@@ -60,7 +69,18 @@ export default function AdminProductsPage() {
                   </TableRow>
                 </TableHeader>
                 <TableBody>
-                  {products.map((product) => (
+                  {isLoading && Array.from({length: 5}).map((_, index) => (
+                     <TableRow key={index}>
+                        <TableCell className="hidden sm:table-cell">
+                          <Skeleton className="aspect-square rounded-md h-16 w-16" />
+                        </TableCell>
+                        <TableCell><Skeleton className="h-5 w-32" /></TableCell>
+                        <TableCell><Skeleton className="h-6 w-16 rounded-full" /></TableCell>
+                        <TableCell className="hidden md:table-cell"><Skeleton className="h-5 w-12" /></TableCell>
+                        <TableCell></TableCell>
+                     </TableRow>
+                  ))}
+                  {products?.map((product) => (
                     <TableRow key={product.id}>
                       <TableCell className="hidden sm:table-cell">
                         <Image

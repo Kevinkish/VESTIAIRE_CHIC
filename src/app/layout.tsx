@@ -5,6 +5,7 @@ import { CartProvider } from '@/hooks/use-cart';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { ThemeProvider } from '@/components/theme-provider';
+import { FirebaseClientProvider } from '@/firebase/client-provider';
 
 export const metadata: Metadata = {
   title: 'Vestiaire Chic',
@@ -30,12 +31,14 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
         >
+          <FirebaseClientProvider>
             <CartProvider>
               <Header />
               <main className="flex-grow">{children}</main>
               <Footer />
             </CartProvider>
             <Toaster />
+          </FirebaseClientProvider>
         </ThemeProvider>
       </body>
     </html>

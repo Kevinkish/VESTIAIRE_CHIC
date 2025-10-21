@@ -1,3 +1,5 @@
+import type { Timestamp } from 'firebase/firestore';
+
 export type Product = {
   id: string;
   name: string;
@@ -35,8 +37,9 @@ export type Order = {
   items: number;
 };
 
-export type User = {
-  id: string;
+export type UserProfile = {
   email: string;
+  name?: string;
   role: 'client' | 'admin';
+  createdAt: Timestamp;
 };

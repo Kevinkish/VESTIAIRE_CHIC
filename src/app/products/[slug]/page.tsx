@@ -2,18 +2,75 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { products } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { useCart } from '@/hooks/use-cart';
+import { useDoc } from '@/firebase';
+import { doc } from 'firebase/firestore';
+import type { Product } from '@/lib/types';
+import { Skeleton } from '@/components/ui/skeleton';
 
 export default function ProductPage({ params }: { params: { slug: string } }) {
-  const product = products.find((p) => p.slug === params.slug);
+  const { data: product, isLoading } = useDoc<Product>(
+    (db) => doc(db, 'products', params.slug)
+  );
+  
   const { addToCart } = useCart();
-  const [selectedSize, setSelectedSize] = useState<string | undefined>(product?.sizes[0]);
-  const [selectedColor, setSelectedColor] = useState<string | undefined>(product?.colors[0]);
+  const [selectedSize, setSelectedSize] = useState<string | undefined>();
+  const [selectedColor, setSelectedColor] = useState<string | undefined>();
+
+  // Set default selections once product data is loaded
+  useState(() => {
+    if (product) {
+      if (!selectedSize && product.sizes.length > 0) {
+        setSelectedSize(product.sizes[0]);
+      }
+      if (!selectedColor && product.colors.length > 0) {
+        setSelectedColor(product.colors[0]);
+      }
+    }
+  });
+
+
+  if (isLoading) {
+    return (
+        <div className="bg-background">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div className="lg:grid lg:grid-cols-2 lg:gap-x-12">
+                    <Skeleton className="aspect-w-1 aspect-h-1 w-full rounded-lg shadow-lg h-[600px]" />
+                    <div className="space-y-6">
+                        <Skeleton className="h-10 w-3/4" />
+                        <Skeleton className="h-8 w-1/4" />
+                        <Separator />
+                        <Skeleton className="h-4 w-full" />
+                        <Skeleton className="h-4 w-full" />
+                        <Skeleton className="h-4 w-3/4" />
+                        <div className="space-y-4">
+                            <Skeleton className="h-6 w-20" />
+                            <div className="flex gap-4">
+                                <Skeleton className="h-14 w-20 rounded-md" />
+                                <Skeleton className="h-14 w-20 rounded-md" />
+                                <Skeleton className="h-14 w-20 rounded-md" />
+                            </div>
+                        </div>
+                        <div className="space-y-4">
+                            <Skeleton className="h-6 w-20" />
+                            <div className="flex gap-4">
+                                <Skeleton className="h-14 w-14 rounded-md" />
+                                <Skeleton className="h-14 w-14 rounded-md" />
+                                <Skeleton className="h-14 w-14 rounded-md" />
+                                <Skeleton className="h-14 w-14 rounded-md" />
+                            </div>
+                        </div>
+                        <Skeleton className="h-12 w-full" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+  }
 
   if (!product) {
     notFound();
