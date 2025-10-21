@@ -40,21 +40,21 @@ export default function AdminLayout({
         <SidebarContent>
           <SidebarMenu>
             <SidebarMenuItem>
-              <SidebarMenuButton href="/admin/orders" tooltip="Orders">
+              <SidebarMenuButton href="/admin/orders" tooltip="Commandes">
                 <ShoppingCart />
-                <span>Orders</span>
+                <span>Commandes</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
-              <SidebarMenuButton href="/admin/products" tooltip="Products">
+              <SidebarMenuButton href="/admin/products" tooltip="Produits">
                 <Package />
-                <span>Products</span>
+                <span>Produits</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
-              <SidebarMenuButton href="/admin/categories" tooltip="Categories">
+              <SidebarMenuButton href="/admin/categories" tooltip="Catégories">
                 <Tag />
-                <span>Categories</span>
+                <span>Catégories</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
           </SidebarMenu>
@@ -62,9 +62,9 @@ export default function AdminLayout({
         <SidebarFooter>
           <SidebarMenu>
             <SidebarMenuItem>
-              <SidebarMenuButton href="/" tooltip="Back to Shop">
+              <SidebarMenuButton href="/" tooltip="Retour à la boutique">
                 <Home />
-                <span>Back to Shop</span>
+                <span>Retour à la boutique</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
           </SidebarMenu>

@@ -19,15 +19,15 @@ export default function SignupPage() {
                  <div className="mb-4 flex justify-center">
                     <Logo />
                 </div>
-                <CardTitle className="text-2xl">Sign Up</CardTitle>
+                <CardTitle className="text-2xl">S'inscrire</CardTitle>
                 <CardDescription>
-                    Enter your information to create an account
+                    Entrez vos informations pour créer un compte
                 </CardDescription>
             </CardHeader>
             <CardContent>
                 <div className="grid gap-4">
                 <div className="grid gap-2">
-                    <Label htmlFor="first-name">Name</Label>
+                    <Label htmlFor="first-name">Nom</Label>
                     <Input id="first-name" placeholder="Max" required />
                 </div>
                 <div className="grid gap-2">
@@ -40,17 +40,17 @@ export default function SignupPage() {
                     />
                 </div>
                 <div className="grid gap-2">
-                    <Label htmlFor="password">Password</Label>
+                    <Label htmlFor="password">Mot de passe</Label>
                     <Input id="password" type="password" />
                 </div>
                 <Button type="submit" className="w-full">
-                    Create an account
+                    Créer un compte
                 </Button>
                 </div>
                 <div className="mt-4 text-center text-sm">
-                Already have an account?{" "}
+                Vous avez déjà un compte ?{" "}
                 <Link href="/login" className="underline">
-                    Log in
+                    Se connecter
                 </Link>
                 </div>
             </CardContent>

@@ -12,7 +12,7 @@ import { Label } from '@/components/ui/label';
 import { Slider } from '@/components/ui/slider';
 import { Search } from 'lucide-react';
 
-const colors = ['Beige', 'Black', 'Blue', 'Brown', 'Green', 'Gray', 'Multi', 'Orange', 'Pink', 'Purple', 'Red', 'White', 'Yellow'];
+const colors = ['Beige', 'Noir', 'Bleu', 'Marron', 'Vert', 'Gris', 'Multi', 'Orange', 'Rose', 'Violet', 'Rouge', 'Blanc', 'Jaune'];
 const sizes = ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL'];
 
 export function ProductFilters() {
@@ -20,18 +20,18 @@ export function ProductFilters() {
     <div className="space-y-6">
       <div className="relative">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-        <Input placeholder="Search products..." className="pl-10" />
+        <Input placeholder="Rechercher des produits..." className="pl-10" />
       </div>
       <Accordion type="multiple" defaultValue={['price', 'colors', 'sizes']} className="w-full">
         <AccordionItem value="price">
-          <AccordionTrigger className="text-base font-medium">Price</AccordionTrigger>
+          <AccordionTrigger className="text-base font-medium">Prix</AccordionTrigger>
           <AccordionContent className="pt-2">
             <div className="space-y-4">
               <Slider
                 defaultValue={[500]}
                 max={1000}
                 step={10}
-                aria-label="Price range slider"
+                aria-label="Sélecteur de fourchette de prix"
               />
               <div className="flex justify-between text-sm text-muted-foreground">
                 <span>$0</span>
@@ -41,7 +41,7 @@ export function ProductFilters() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="colors">
-          <AccordionTrigger className="text-base font-medium">Color</AccordionTrigger>
+          <AccordionTrigger className="text-base font-medium">Couleur</AccordionTrigger>
           <AccordionContent className="pt-2">
             <div className="space-y-3">
               {colors.map((color) => (
@@ -56,7 +56,7 @@ export function ProductFilters() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="sizes">
-          <AccordionTrigger className="text-base font-medium">Size</AccordionTrigger>
+          <AccordionTrigger className="text-base font-medium">Taille</AccordionTrigger>
           <AccordionContent className="pt-2">
             <div className="space-y-3">
               {sizes.map((size) => (

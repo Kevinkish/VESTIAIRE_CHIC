@@ -30,7 +30,7 @@ export type Order = {
   id: string;
   customerName: string;
   total: number;
-  status: 'Pending' | 'Shipped' | 'Delivered' | 'Canceled';
+  status: 'En attente' | 'Expédiée' | 'Livrée' | 'Annulée';
   date: string;
   items: number;
 };

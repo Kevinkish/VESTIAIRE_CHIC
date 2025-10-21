@@ -25,13 +25,13 @@ import { orders } from '@/lib/data';
 export default function AdminOrdersPage() {
   const getStatusVariant = (status: string) => {
     switch (status) {
-      case 'Delivered':
+      case 'Livrée':
         return 'default';
-      case 'Pending':
+      case 'En attente':
         return 'secondary';
-      case 'Shipped':
+      case 'Expédiée':
         return 'outline';
-      case 'Canceled':
+      case 'Annulée':
         return 'destructive';
       default:
         return 'default';
@@ -45,32 +45,32 @@ export default function AdminOrdersPage() {
           <Tabs defaultValue="all">
             <div className="flex items-center">
               <TabsList>
-                <TabsTrigger value="all">All</TabsTrigger>
-                <TabsTrigger value="pending">Pending</TabsTrigger>
-                <TabsTrigger value="shipped">Shipped</TabsTrigger>
-                <TabsTrigger value="delivered">Delivered</TabsTrigger>
+                <TabsTrigger value="all">Toutes</TabsTrigger>
+                <TabsTrigger value="pending">En attente</TabsTrigger>
+                <TabsTrigger value="shipped">Expédiées</TabsTrigger>
+                <TabsTrigger value="delivered">Livrées</TabsTrigger>
                 <TabsTrigger value="canceled" className="hidden sm:flex">
-                  Canceled
+                  Annulées
                 </TabsTrigger>
               </TabsList>
             </div>
             <TabsContent value="all">
               <Card>
                 <CardHeader>
-                  <CardTitle>Orders</CardTitle>
+                  <CardTitle>Commandes</CardTitle>
                   <CardDescription>
-                    A list of all the orders from your store.
+                    La liste de toutes les commandes de votre boutique.
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
                   <Table>
                     <TableHeader>
                       <TableRow>
-                        <TableHead>Order</TableHead>
-                        <TableHead>Customer</TableHead>
-                        <TableHead>Status</TableHead>
+                        <TableHead>Commande</TableHead>
+                        <TableHead>Client</TableHead>
+                        <TableHead>Statut</TableHead>
                         <TableHead>Date</TableHead>
-                        <TableHead className="text-right">Amount</TableHead>
+                        <TableHead className="text-right">Montant</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>

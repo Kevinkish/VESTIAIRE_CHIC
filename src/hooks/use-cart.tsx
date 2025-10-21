@@ -100,8 +100,8 @@ export const useCart = () => {
   const addToCart = (product: Product, size: string, color: string) => {
     context.dispatch({ type: 'ADD_ITEM', payload: { product, size, color } });
     toast({
-      title: "Added to cart",
-      description: `${product.name} has been added to your cart.`,
+      title: "Ajouté au panier",
+      description: `${product.name} a été ajouté à votre panier.`,
     });
   };
 

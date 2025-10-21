@@ -55,7 +55,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <form className="mt-8">
               {/* Colors */}
               <div>
-                <h3 className="text-sm font-medium text-foreground">Color</h3>
+                <h3 className="text-sm font-medium text-foreground">Couleur</h3>
                 <RadioGroup value={selectedColor} onValueChange={setSelectedColor} className="mt-4 flex flex-wrap gap-4">
                   {product.colors.map((color) => (
                     <Label key={color} htmlFor={`color-${color}`} className={`relative p-4 flex items-center justify-center rounded-md border cursor-pointer focus:outline-none ${selectedColor === color ? 'ring-2 ring-primary' : ''}`}>
@@ -69,9 +69,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               {/* Sizes */}
               <div className="mt-8">
                 <div className="flex items-center justify-between">
-                  <h3 className="text-sm font-medium text-foreground">Size</h3>
+                  <h3 className="text-sm font-medium text-foreground">Taille</h3>
                   <a href="#" className="text-sm font-medium text-primary hover:text-primary/80">
-                    Size guide
+                    Guide des tailles
                   </a>
                 </div>
 
@@ -86,7 +86,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               </div>
 
               <Button type="button" size="lg" className="mt-10 w-full" onClick={handleAddToCart} disabled={!selectedColor || !selectedSize}>
-                Add to cart
+                Ajouter au panier
               </Button>
             </form>
           </div>

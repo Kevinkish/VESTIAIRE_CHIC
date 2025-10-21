@@ -31,24 +31,24 @@ export default function AdminCategoriesPage() {
               <Button size="sm" className="h-8 gap-1">
                 <PlusCircle className="h-3.5 w-3.5" />
                 <span className="sr-only sm:not-sr-only sm:whitespace-nowrap">
-                  Add Category
+                  Ajouter une catégorie
                 </span>
               </Button>
             </div>
           </div>
           <Card>
             <CardHeader>
-              <CardTitle>Categories</CardTitle>
+              <CardTitle>Catégories</CardTitle>
               <CardDescription>
-                Manage your product categories.
+                Gérez les catégories de vos produits.
               </CardDescription>
             </CardHeader>
             <CardContent>
               <Table>
                 <TableHeader>
                   <TableRow>
-                    <TableHead>Name</TableHead>
-                    <TableHead>Product Count</TableHead>
+                    <TableHead>Nom</TableHead>
+                    <TableHead>Nombre de produits</TableHead>
                     <TableHead>
                       <span className="sr-only">Actions</span>
                     </TableHead>

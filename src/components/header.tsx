@@ -27,7 +27,7 @@ export function Header() {
             href="/"
             className="hidden md:block text-foreground/60 transition-colors hover:text-foreground/80"
           >
-            Shop
+            Boutique
           </Link>
           <Link
             href="/admin/orders"
@@ -39,16 +39,16 @@ export function Header() {
 
         <div className="flex flex-1 items-center justify-end gap-2">
           <ThemeToggle />
-          <Button variant="ghost" size="icon" aria-label="Search">
+          <Button variant="ghost" size="icon" aria-label="Rechercher">
             <Search className="h-5 w-5" />
           </Button>
           <Link href="/login" passHref>
-            <Button variant="ghost" size="icon" aria-label="Account">
+            <Button variant="ghost" size="icon" aria-label="Compte">
               <User className="h-5 w-5" />
             </Button>
           </Link>
           <Link href="/cart" passHref>
-            <Button variant="ghost" size="icon" className="relative" aria-label="Shopping Cart">
+            <Button variant="ghost" size="icon" className="relative" aria-label="Panier d'achats">
               <ShoppingCart className="h-5 w-5" />
               {totalItems > 0 && (
                 <Badge

@@ -15,15 +15,15 @@ export default function CartPage() {
     <div className="bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl mb-8">
-          Shopping Cart
+          Panier
         </h1>
         {state.items.length === 0 ? (
           <div className="text-center py-20 border-2 border-dashed rounded-lg">
             <ShoppingBag className="mx-auto h-12 w-12 text-muted-foreground" />
-            <h2 className="mt-4 text-xl font-semibold">Your cart is empty</h2>
-            <p className="mt-2 text-muted-foreground">Looks like you haven't added anything to your cart yet.</p>
+            <h2 className="mt-4 text-xl font-semibold">Votre panier est vide</h2>
+            <p className="mt-2 text-muted-foreground">Il semble que vous n'ayez encore rien ajouté à votre panier.</p>
             <Button asChild className="mt-6">
-              <Link href="/">Continue Shopping</Link>
+              <Link href="/">Continuer vos achats</Link>
             </Button>
           </div>
         ) : (
@@ -64,7 +64,7 @@ export default function CartPage() {
                         <div className="flex">
                           <Button variant="ghost" type="button" onClick={() => removeFromCart(item.id)}>
                             <X className="h-5 w-5 mr-1" />
-                            Remove
+                            Retirer
                           </Button>
                         </div>
                       </div>
@@ -76,25 +76,25 @@ export default function CartPage() {
             <aside className="lg:col-span-1">
               <Card className="shadow-lg">
                 <CardHeader>
-                  <CardTitle>Order Summary</CardTitle>
+                  <CardTitle>Résumé de la commande</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div className="flex justify-between">
-                    <span>Subtotal ({totalItems} items)</span>
+                    <span>Sous-total ({totalItems} articles)</span>
                     <span>${totalPrice.toFixed(2)}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Shipping</span>
+                    <span>Livraison</span>
                     <span>$0.00</span>
                   </div>
                    <Separator />
                    <div className="flex justify-between font-semibold text-lg">
-                    <span>Order total</span>
+                    <span>Total de la commande</span>
                     <span>${totalPrice.toFixed(2)}</span>
                   </div>
                 </CardContent>
                 <CardFooter>
-                   <Button size="lg" className="w-full">Proceed to Checkout</Button>
+                   <Button size="lg" className="w-full">Passer à la caisse</Button>
                 </CardFooter>
               </Card>
             </aside>

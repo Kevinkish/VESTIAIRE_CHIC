@@ -30,16 +30,16 @@ export default function AdminProductsPage() {
               <Button size="sm" className="h-8 gap-1">
                 <PlusCircle className="h-3.5 w-3.5" />
                 <span className="sr-only sm:not-sr-only sm:whitespace-nowrap">
-                  Add Product
+                  Ajouter un produit
                 </span>
               </Button>
             </div>
           </div>
           <Card>
             <CardHeader>
-              <CardTitle>Products</CardTitle>
+              <CardTitle>Produits</CardTitle>
               <CardDescription>
-                Manage your products and view their sales performance.
+                Gérez vos produits et consultez leurs performances de vente.
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -49,10 +49,10 @@ export default function AdminProductsPage() {
                     <TableHead className="hidden w-[100px] sm:table-cell">
                       <span className="sr-only">Image</span>
                     </TableHead>
-                    <TableHead>Name</TableHead>
-                    <TableHead>Status</TableHead>
+                    <TableHead>Nom</TableHead>
+                    <TableHead>Statut</TableHead>
                     <TableHead className="hidden md:table-cell">
-                      Price
+                      Prix
                     </TableHead>
                     <TableHead>
                       <span className="sr-only">Actions</span>
@@ -75,14 +75,14 @@ export default function AdminProductsPage() {
                         {product.name}
                       </TableCell>
                       <TableCell>
-                        <Badge variant="outline">Active</Badge>
+                        <Badge variant="outline">Actif</Badge>
                       </TableCell>
                       <TableCell className="hidden md:table-cell">
                         ${product.price.toFixed(2)}
                       </TableCell>
                       <TableCell>
                         <Button variant="ghost" size="icon">
-                            <span className="sr-only">Edit</span>
+                            <span className="sr-only">Modifier</span>
                         </Button>
                       </TableCell>
                     </TableRow>
