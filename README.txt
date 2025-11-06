@@ -1,4 +1,4 @@
-# Projet : Vestiaire Chic
+Projet : Vestiaire Chic
 
 Vestiaire Chic est une application web de e-commerce moderne, conçue pour une boutique de mode qui propose des vêtements et accessoires élégants. L'application offre une expérience utilisateur soignée pour les clients et un tableau de bord complet pour les administrateurs.
 
@@ -38,7 +38,6 @@ Ce projet est construit avec une stack technique moderne, performante et mainten
 
 Le projet suit une structure organisée et logique, typique d'une application Next.js moderne.
 
-```
 /
 ├── src/
 │   ├── app/                    # Routes de l'application (App Router)
@@ -86,25 +85,20 @@ Le projet suit une structure organisée et logique, typique d'une application Ne
 ├── firestore.rules             # Règles de sécurité pour la base de données Firestore
 ├── next.config.ts              # Configuration de Next.js
 └── package.json                # Dépendances et scripts du projet
-```
 
 ## Démarrage
 
 1.  **Installer les dépendances** :
-    ```bash
     npm install
-    ```
 
 2.  **Configurer Firebase** :
-    - Créez un projet sur la [console Firebase](https://console.firebase.google.com/).
+    - Créez un projet sur la console Firebase (https://console.firebase.google.com/).
     - Activez **Firestore Database** et **Firebase Authentication** (avec le fournisseur Email/Mot de passe).
     - Dans les paramètres de votre projet, créez une application web et copiez l'objet de configuration `firebaseConfig`.
     - Collez cet objet dans `src/firebase/config.ts`.
 
 3.  **Lancer le serveur de développement** :
-    ```bash
     npm run dev
-    ```
 
 4.  **Peupler la base de données** :
     - Une fois l'application lancée, visitez la page `/seed`.
