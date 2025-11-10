@@ -77,6 +77,36 @@
       "description": "A classic camel wool coat for timeless style.",
       "imageUrl": "https://images.unsplash.com/photo-1545588249-81f29551211e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b29sJTIwY29hdHxlbnwwfHx8fDE3NjI2NjUyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "wool coat"
+    },
+    {
+      "id": "product-kids-jacket-1",
+      "description": "A cool and durable denim jacket for kids.",
+      "imageUrl": "https://images.unsplash.com/photo-1596294363385-2c8c430c6ea8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxraWRzJTIwZGVuaW0lMjBqYWNrZXR8ZW58MHx8fHwxNzYyODAwMzM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids jacket"
+    },
+    {
+      "id": "product-kids-tshirt-1",
+      "description": "A fun dinosaur printed t-shirt for kids.",
+      "imageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxraWRzJTIwdHNoaXJ0fGVufDB8fHx8MTc2MjgwMDQwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids tshirt"
+    },
+    {
+      "id": "product-kids-leggings-1",
+      "description": "Comfortable and stretchy leggings for active kids.",
+      "imageUrl": "https://images.unsplash.com/photo-1603217041431-9a742b083b8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxraWRzJTIwbGVnZ2luZ3N8ZW58MHx8fHwxNzYyODAwNDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids leggings"
+    },
+    {
+      "id": "product-kids-hoodie-1",
+      "description": "A soft and cozy hoodie for children.",
+      "imageUrl": "https://images.unsplash.com/photo-1564415428666-0744763b6594?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxraWRzJTIwaG9vZGllfGVufDB8fHx8MTc2MjgwMDUxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids hoodie"
+    },
+    {
+      "id": "product-kids-sneakers-1",
+      "description": "Playful and colorful sneakers for kids.",
+      "imageUrl": "https://images.unsplash.com/photo-1551103782-8ab07afd45c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxraWRzJTIwc25lYWtlcnN8ZW58MHx8fHwxNzYyODAwNTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids sneakers"
     }
   ]
 }
