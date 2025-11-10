@@ -25,6 +25,7 @@ import { useCollection } from '@/firebase';
 import { collection, query, where } from 'firebase/firestore';
 import type { Order } from '@/lib/types';
 import { Skeleton } from '@/components/ui/skeleton';
+import AdminGuard from '../admin-guard';
 
 export default function AdminOrdersPage() {
   const { data: allOrders, isLoading: isLoadingAll } = useCollection<Order>(db => collection(db, 'orders'));
@@ -75,9 +76,10 @@ export default function AdminOrdersPage() {
   }
 
   return (
-    <div className="flex min-h-screen w-full flex-col bg-muted/40">
-      <div className="flex flex-col sm:gap-4 sm:py-4 sm:pl-14">
-        <main className="grid flex-1 items-start gap-4 p-4 sm:px-6 sm:py-0 md:gap-8">
+    <AdminGuard>
+      <div className="flex min-h-screen w-full flex-col bg-muted/40">
+        <main className="flex flex-col flex-1 gap-4 p-4 md:gap-8 md:p-8">
+           <h1 className="font-semibold text-lg md:text-2xl">Commandes</h1>
           <Tabs defaultValue="all">
             <div className="flex items-center">
               <TabsList>
@@ -120,6 +122,6 @@ export default function AdminOrdersPage() {
           </Tabs>
         </main>
       </div>
-    </div>
+    </AdminGuard>
   );
 }

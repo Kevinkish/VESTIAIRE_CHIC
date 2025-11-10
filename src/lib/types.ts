@@ -1,7 +1,7 @@
 import type { Timestamp } from 'firebase/firestore';
 
 export type Product = {
-  id: string;
+  id: string; // This will be the document ID (slug)
   name: string;
   slug: string;
   description: string;
@@ -13,7 +13,7 @@ export type Product = {
 };
 
 export type Category = {
-  id: string;
+  id: string; // This will be the document ID
   name: string;
   slug: string;
 };
@@ -38,6 +38,7 @@ export type Order = {
 };
 
 export type UserProfile = {
+  uid: string;
   email: string;
   name?: string;
   role: 'client' | 'admin';
