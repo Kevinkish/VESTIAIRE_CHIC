@@ -3,79 +3,79 @@
     {
       "id": "vestiaire-chic-hero",
       "description": "A stylish woman in a chic outfit, embodying the brand's aesthetic.",
-      "imageUrl": "https://picsum.photos/seed/101/1200/800",
+      "imageUrl": "https://images.unsplash.com/photo-1574015974293-817f0ebebb74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBmYXNoaW9ufGVufDB8fHx8MTc2Mjc1OTE1MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman fashion"
     },
     {
       "id": "product-tshirt-1",
       "description": "A high-quality white t-shirt made from organic cotton.",
-      "imageUrl": "https://picsum.photos/seed/102/800/1000",
+      "imageUrl": "https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzYyNzA5MTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "white t-shirt"
     },
     {
       "id": "product-dress-1",
       "description": "An elegant beige linen dress perfect for summer days.",
-      "imageUrl": "https://picsum.photos/seed/103/800/1200",
+      "imageUrl": "https://images.unsplash.com/photo-1555620366-c4c9d9cbb8e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiZWlnZSUyMGRyZXNzfGVufDB8fHx8MTc2MjczOTM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beige dress"
     },
     {
       "id": "product-pants-1",
       "description": "Classic black tailored trousers for a sophisticated look.",
-      "imageUrl": "https://picsum.photos/seed/104/800/1200",
+      "imageUrl": "https://images.unsplash.com/photo-1615945345726-219ecc78189e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibGFjayUyMHBhbnRzfGVufDB8fHx8MTc2Mjc2NTg5OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "black pants"
     },
     {
       "id": "product-jacket-1",
       "description": "A versatile denim jacket with a modern fit.",
-      "imageUrl": "https://picsum.photos/seed/105/800/1000",
+      "imageUrl": "https://images.unsplash.com/photo-1618393649689-c997c7455ef5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZW5pbSUyMGphY2tldHxlbnwwfHx8fDE3NjI2NzYxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "denim jacket"
     },
     {
       "id": "product-shoes-1",
       "description": "Minimalist white leather sneakers for everyday wear.",
-      "imageUrl": "https://picsum.photos/seed/106/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1722489291778-cb2a414d6ee0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aGl0ZSUyMHNuZWFrZXJzfGVufDB8fHx8MTc2MjcwOTE4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "white sneakers"
     },
     {
       "id": "product-bag-1",
       "description": "A timeless brown leather tote bag.",
-      "imageUrl": "https://picsum.photos/seed/107/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1647540945262-7da3bd1a3d96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwYmFnfGVufDB8fHx8MTc2MjY4MTMwMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "leather bag"
     },
     {
       "id": "product-sweater-1",
       "description": "A cozy sage green cashmere sweater.",
-      "imageUrl": "https://picsum.photos/seed/108/800/1000",
+      "imageUrl": "https://images.unsplash.com/photo-1554583826-08610bcb6c3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxncmVlbiUyMHN3ZWF0ZXJ8ZW58MHx8fHwxNzYyNzc4MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "green sweater"
     },
     {
       "id": "product-skirt-1",
       "description": "A flowing floral midi skirt.",
-      "imageUrl": "https://picsum.photos/seed/109/800/1200",
+      "imageUrl": "https://images.unsplash.com/photo-1526137087067-de9c3afe9492?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmbG9yYWwlMjBza2lydHxlbnwwfHx8fDE3NjI3NjUzNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "floral skirt"
     },
     {
       "id": "product-blouse-1",
       "description": "A silk blouse with delicate button details.",
-      "imageUrl": "https://picsum.photos/seed/110/800/1000",
+      "imageUrl": "https://images.unsplash.com/photo-1694243382431-90d1934d6c3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWxrJTIwYmxvdXNlfGVufDB8fHx8MTc2MjY4Mjc5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "silk blouse"
     },
     {
       "id": "product-jeans-1",
       "description": "Straight-leg light-wash denim jeans.",
-      "imageUrl": "https://picsum.photos/seed/111/800/1200",
+      "imageUrl": "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW5pbSUyMGplYW5zfGVufDB8fHx8MTc2Mjc1NjYzMHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "denim jeans"
     },
     {
       "id": "product-heels-1",
       "description": "Elegant black strap heels for evening occasions.",
-      "imageUrl": "https://picsum.photos/seed/112/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1591884807235-1dc6c2e148b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMGhlZWxzfGVufDB8fHx8MTc2MjczMjMyMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "black heels"
     },
     {
       "id": "product-coat-1",
       "description": "A classic camel wool coat for timeless style.",
-      "imageUrl": "https://picsum.photos/seed/113/800/1200",
+      "imageUrl": "https://images.unsplash.com/photo-1545588249-81f29551211e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b29sJTIwY29hdHxlbnwwfHx8fDE3NjI2NjUyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "wool coat"
     }
   ]
