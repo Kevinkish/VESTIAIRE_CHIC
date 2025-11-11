@@ -103,3 +103,53 @@ Le projet suit une structure organisée et logique, typique d'une application Ne
 4.  **Peupler la base de données** :
     - Une fois l'application lancée, visitez la page `/seed`.
     - Cliquez sur le bouton pour ajouter les produits, catégories et commandes de démonstration à votre base de données Firestore.
+
+## Modélisation des Données
+
+Ce tableau décrit la structure des collections principales dans la base de données Firestore.
+
+| Champ de données  | Format/Type       | Description                                                 | Entité        |
+|-------------------|-------------------|-------------------------------------------------------------|---------------|
+| **Produit**       |                   |                                                             |               |
+| `id`              | string            | Identifiant unique du produit (généralement le slug)        | `Product`     |
+| `name`            | string            | Nom du produit affiché dans la boutique                     | `Product`     |
+| `slug`            | string            | Version du nom optimisée pour les URL                       | `Product`     |
+| `description`     | string            | Description détaillée du produit                            | `Product`     |
+| `price`           | number            | Prix du produit                                             | `Product`     |
+| `images`          | array (of object) | Liste des images du produit (URL, alt, etc.)                | `Product`     |
+| `sizes`           | array (of string) | Tailles disponibles pour le produit (ex: "S", "M")          | `Product`     |
+| `colors`          | array (of string) | Couleurs disponibles pour le produit (ex: "Noir")           | `Product`     |
+| `category`        | string            | Nom de la catégorie à laquelle le produit est associé       | `Product`     |
+|                   |                   |                                                             |               |
+| **Catégorie**     |                   |                                                             |               |
+| `id`              | string            | Identifiant unique de la catégorie                          | `Category`    |
+| `name`            | string            | Nom de la catégorie (ex: "Robes")                           | `Category`    |
+| `slug`            | string            | Version du nom optimisée pour les URL                       | `Category`    |
+|                   |                   |                                                             |               |
+| **Commande**      |                   |                                                             |               |
+| `id`              | string            | Identifiant unique de la commande (ex: "ORD-001")           | `Order`       |
+| `customerName`    | string            | Nom du client qui a passé la commande                       | `Order`       |
+| `total`           | number            | Montant total de la commande                                | `Order`       |
+| `status`          | string            | Statut actuel de la commande (En attente, Expédiée, etc.)   | `Order`       |
+| `date`            | string (date)     | Date à laquelle la commande a été passée                    | `Order`       |
+| `items`           | integer           | Nombre d'articles dans la commande                          | `Order`       |
+|                   |                   |                                                             |               |
+| **Profil Utilisateur**|               |                                                             |               |
+| `uid`             | string            | Identifiant unique de l'utilisateur (fourni par Firebase Auth)| `UserProfile` |
+| `email`           | string (email)    | Adresse email de l'utilisateur                              | `UserProfile` |
+| `name`            | string            | Nom de l'utilisateur                                        | `UserProfile` |
+| `role`            | string (enum)     | Rôle de l'utilisateur ("client" or "admin")                 | `UserProfile` |
+| `createdAt`       | timestamp         | Date et heure de création du compte                         | `UserProfile` |
+
+## Cardinalités et Relations
+
+Ce tableau décrit les relations entre les différentes entités du système.
+
+| Entité A    | Cardinalité | Entité B      | Description de la relation                                  |
+|-------------|:-----------:|---------------|-------------------------------------------------------------|
+| Catégorie   | **1 , N**   | Produit       | Une catégorie peut contenir plusieurs produits.               |
+| Produit     | **1 , 1**   | Catégorie     | Un produit appartient à une seule catégorie.                  |
+| Utilisateur | **0 , N**   | Commande      | Un utilisateur (client) peut passer zéro ou plusieurs commandes.|
+| Commande    | **1 , 1**   | Utilisateur   | Une commande est passée par un et un seul utilisateur.      |
+| Commande    | **1 , N**   | Produit       | Une commande est composée d'au moins un produit.            |
+| Produit     | **0 , N**   | Commande      | Un produit peut être présent dans plusieurs commandes.        |
