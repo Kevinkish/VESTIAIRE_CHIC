@@ -99,10 +99,10 @@ Le projet suit une structure organisée et logique, typique d'une application Ne
 
 3.  **Lancer le serveur de développement** :
     npm run dev
-
-4.  **Peupler la base de données** :
-    - Une fois l'application lancée, visitez la page `/seed`.
-    - Cliquez sur le bouton pour ajouter les produits, catégories et commandes de démonstration à votre base de données Firestore.
+    
+    4.  **Peupler la base de données** :
+        - Une fois l'application lancée, visitez la page `/seed`.
+            - Cliquez sur le bouton pour ajouter les produits, catégories et commandes de démonstration à votre base de données Firestore.
 
 ## Modélisation des Données
 
